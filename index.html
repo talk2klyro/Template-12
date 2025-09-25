@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community Hub — Projects & Impact</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary:#3b82f6;
+    --secondary:#10b981;
+    --accent:#f59e0b;
+    --bg:#f3f4f6;
+    --text:#111827;
+    --muted:#6b7280;
+    --radius:14px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.6;}
+  a{text-decoration:none;color:inherit;}
+
+  header{background:#fff;padding:20px 30px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 4px 20px rgba(0,0,0,0.05);}
+  .logo{font-weight:700;color:var(--primary);font-size:1.8rem;}
+  nav a{margin-left:20px;font-weight:500;color:var(--text);transition:0.3s;}
+  nav a:hover{color:var(--primary);}
+
+  .hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:80px 20px;}
+  .hero h1{font-size:3rem;color:var(--primary);margin-bottom:15px;}
+  .hero p{color:var(--muted);font-size:1.1rem;margin-bottom:30px;}
+  .btn{padding:12px 26px;border-radius:var(--radius);font-weight:600;cursor:pointer;transition:all 0.3s;display:inline-block;}
+  .btn-primary{background:var(--primary);color:#fff;}
+  .btn-primary:hover{background:var(--secondary);transform:translateY(-2px) scale(1.02);}
+  .btn-outline{border:2px solid var(--primary);color:var(--primary);}
+  .btn-outline:hover{background:var(--primary);color:#fff;transform:translateY(-2px) scale(1.02);}
+
+  section{padding:60px 20px;}
+  h2{text-align:center;font-size:2.5rem;color:var(--primary);margin-bottom:50px;position:relative;}
+  h2::after{content:'';display:block;width:60px;height:4px;background:var(--primary);margin:10px auto 0;border-radius:2px;}
+
+  .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;}
+  .project-card{background:#fff;padding:20px;border-radius:var(--radius);box-shadow:0 6px 20px rgba(0,0,0,0.08);transition:all 0.3s ease;}
+  .project-card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 12px 35px rgba(0,0,0,0.12);}
+  .project-card img{width:100%;border-radius:var(--radius);}
+  .project-card h3{margin:15px 0 10px;color:var(--primary);}
+  .project-card p{color:var(--muted);font-size:0.95rem;}
+
+  footer{text-align:center;padding:35px 20px;color:var(--muted);font-size:14px;border-top:1px solid #e5e7eb;}
+
+  @media(max-width:768px){.hero h1{font-size:2.2rem;}.hero p{font-size:1rem;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Community Hub</div>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Empowering Local Communities</h1>
+  <p>Discover impactful projects and initiatives that create positive change.</p>
+  <div>
+    <a href="#projects" class="btn btn-primary">View Projects</a>
+    <a href="#contact" class="btn btn-outline">Join Us</a>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Featured Community Projects</h2>
+  <div class="projects">
+    <div class="project-card">
+      <img src="https://via.placeholder.com/300x200" alt="Project 1">
+      <h3>Community Garden</h3>
+      <p>Supporting local food production and sustainable gardening practices.</p>
+    </div>
+    <div class="project-card">
+      <img src="https://via.placeholder.com/300x200" alt="Project 2">
+      <h3>Health Awareness Campaign</h3>
+      <p>Promoting vaccination and maternal health in rural communities.</p>
+    </div>
+    <div class="project-card">
+      <img src="https://via.placeholder.com/300x200" alt="Project 3">
+      <h3>Youth Education Program</h3>
+      <p>Empowering young learners through skill-based workshops and mentorship.</p>
+    </div>
+    <div class="project-card">
+      <img src="https://via.placeholder.com/300x200" alt="Project 4">
+      <h3>Clean Water Initiative</h3>
+      <p>Installing safe water systems to improve community health and hygiene.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form style="max-width:500px;margin:auto;">
+    <label for="name">Name</label>
+    <input id="name" type="text" required style="width:100%;padding:12px;margin-bottom:16px;border-radius:var(--radius);border:1px solid #d1d5db;">
+    <label for="email">Email</label>
+    <input id="email" type="email" required style="width:100%;padding:12px;margin-bottom:16px;border-radius:var(--radius);border:1px solid #d1d5db;">
+    <label for="message">Message</label>
+    <textarea id="message" required style="width:100%;padding:12px;margin-bottom:16px;border-radius:var(--radius);border:1px solid #d1d5db;"></textarea>
+    <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  &copy; <span id="year"></span> Community Hub — All Rights Reserved
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
